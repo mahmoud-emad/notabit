@@ -8,7 +8,9 @@ allowBuilds:
 overrides:
   # @hey-api's ref parser pins 4.2.0, which has CPU-exhaustion advisories.
   js-yaml: 4.3.2
-  # eslint 10 pins minimatch 10.x, which has a denial-of-service advisory.
-  minimatch: 11.0.1
+  # eslint 10 pins minimatch 10.x (denial of service); 11.0.0 to 11.0.6 have a quadratic-compile one, fixed in 11.0.7, and 11.0.8 fixes two more.
+  minimatch: 11.0.8
+  # cross-spawn 7.0.x has a command-injection advisory on Windows, fixed in 7.1.0.
+  cross-spawn: 8.0.0
   # eslint-plugin-react-hooks pulls zod 4.6.5, which has an advisory fixed in 4.6.6.
   zod: 4.6.6
