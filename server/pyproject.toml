@@ -9,11 +9,11 @@ dependencies = [
     # Microsoft's free neural voices (speech/microsoft.py). LGPLv3, used
     # unmodified as a dependency.
     "edge-tts==7.4.2",
-    "fastapi==0.165.0",
+    "fastapi==0.165.2",
     "fonttools==4.69.1",
     "httpx==0.29.0",
     # The openai SDK's own fork of httpx; the AI client uses it directly.
-    "httpx2==2.17.0",
+    "httpx2==2.18.1",
     "lxml==6.2.1",
     # Decodes Edge's MP3 to WAV without ffmpeg. MIT.
     "mcp==2.3.0",
@@ -22,25 +22,25 @@ dependencies = [
     # onnxruntime (MIT), the same runtime version the page uses.
     "numpy==2.5.5",
     "onnxruntime==1.32.0",
-    "openai==3.60.0",
+    "openai==3.65.0",
     "openpyxl==3.1.5",
     "pdfplumber==0.11.11",
     "pgvector==0.5.1",
-    "playwright==1.65.2",
+    "playwright==1.65.3",
     "procrastinate==3.11.0",
     "psycopg[binary,pool]==3.3.9",
     "pydantic==2.14.4",
-    "pydantic-settings==2.16.3",
+    "pydantic-settings==2.16.4",
     "pypdfium2==5.15.2",
     "python-multipart>=0.0.20",
     "python-pptx==1.0.2",
     "semantic-text-splitter==0.33.6",
     "skia-python==144.1",
-    "sqlalchemy[asyncio]==2.1.9",
+    "sqlalchemy[asyncio]==2.1.10",
     "trafilatura==2.4.0",
-    "uvicorn[standard]==0.55.0",
+    "uvicorn[standard]==0.56.0",
     # YouTube captions for a video link (youtube.py). MIT.
-    "youtube-transcript-api==1.2.5",
+    "youtube-transcript-api==1.2.6",
 ]
 
 [dependency-groups]
