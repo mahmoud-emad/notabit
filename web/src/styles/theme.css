@@ -14,8 +14,8 @@
  *  - chrome sits quieter than content, so the work leads;
  *  - off-white text on dark, never pure white; dark-grey, never black, on light.
  *
- * Every text-on-surface pair below is held to WCAG AA by the tests in
- * `theme.rs`, which read this file, in both themes.
+ * Core opaque text-on-surface pairs are checked against WCAG AA in
+ * `theme.test.ts` for both themes.
  *
  * Dark is the studio's own default; data-bs-theme="light" on <html> is the
  * viewer's choice in Settings, kept in their browser. The device's setting is
